@@ -23,7 +23,7 @@ git clone https://github.com/clcmj/KiCad-AI-Skill.git "$HOME/.agents/skills/kica
 python3 "$HOME/.agents/skills/kicad/scripts/kicad.py" doctor
 ```
 
-不使用 Git 的读者可以下载 [kicad-skill.zip](https://github.com/clcmj/KiCad-AI-Skill/releases/download/v1.0.0/kicad-skill.zip)，将解压得到的 `kicad` 文件夹放入 `~/.agents/skills/`。避免嵌套成 `kicad/kicad/SKILL.md`。
+不使用 Git 的读者可以下载 [kicad-skill.zip](https://github.com/clcmj/KiCad-AI-Skill/releases/latest/download/kicad-skill.zip)，将解压得到的 `kicad` 文件夹放入 `~/.agents/skills/`。避免嵌套成 `kicad/kicad/SKILL.md`。
 
 在 Codex 新对话里输入 `$kicad`，选中 **KiCad 电路设计助手**。如果没有出现，重启 Codex 后再试。
 
@@ -57,7 +57,7 @@ $kicad 我有一颗四脚 DHT11，准备通过短线接 ESP32-S3 的 3V3、GPIO4
 | 查看和移动元件 | `board`、`move`、`live` | 读取已保存的板、在副本里移动元件，或通过 IPC 操作打开的 PCB |
 | 导出与估价 | `export`、`cost`、`fab` | SVG、PNG、STEP、BOM、坐标、按本地报价估价、Gerber 和钻孔包 |
 
-[设计流程和限制](references/流程.md) · [引脚清单](references/example.json) · [封装尺寸示例](references/module.json) · [报价表示例](references/prices.csv)
+[设计流程和限制](references/workflow.md) · [引脚清单](references/example.json) · [封装尺寸示例](references/module.json) · [报价表示例](references/prices.csv)
 
 ## 直接运行脚本
 
