@@ -1,0 +1,4 @@
+interface:
+  display_name: "KiCad 电路设计助手"
+  short_description: "生成原理图和通孔小板，辅助布局布线、接线复核、物料估价和打样"
+  default_prompt: "用 $kicad 核对我的器件和引脚，列出待确认的尺寸，按需求生成可编辑草稿并检查。"

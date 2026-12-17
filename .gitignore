@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+outputs/
+*.kicad_prl
+*.lck
+*-backups/
+*.zip

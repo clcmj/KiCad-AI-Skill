@@ -1,0 +1,17 @@
+{
+  "name": "SignalAdapter",
+  "board_mm": [38, 24],
+  "track_mm": 0.3,
+  "clearance_mm": 0.25,
+  "parts": [
+    {"ref":"J1", "symbol":"Connector_Generic:Conn_01x03", "value":"IN", "footprint":"Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical", "at_mm":[4,9.46], "pins":{"1":"VCC","2":"DATA","3":"GND"}},
+    {"ref":"J2", "symbol":"Connector_Generic:Conn_01x03", "value":"OUT", "footprint":"Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical", "at_mm":[34,9.46], "pins":{"1":"VCC","2":"DATA","3":"GND"}},
+    {"ref":"R1", "symbol":"Device:R", "value":"4.7k", "footprint":"Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal", "pins":{"1":"VCC","2":"DATA"}}
+  ],
+  "rules": {
+    "nets":{"VCC":["J1.1","J2.1","R1.1"],"DATA":["J1.2","J2.2","R1.2"],"GND":["J1.3","J2.3"]},
+    "pullups":[{"ref":"R1","power":"VCC","signal":"DATA","value":"4.7k"}],
+    "voltages":{"VCC":3.3},
+    "limits":{"J2.1":[3.0,3.6]}
+  }
+}

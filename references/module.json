@@ -1,0 +1,9 @@
+{
+  "name":"SampleHeader",
+  "body_mm":[-1.27,-1.27,2.54,7.62],
+  "pads":[
+    {"num":"1","at_mm":[0,0],"drill_mm":1.0,"diameter_mm":1.7},
+    {"num":"2","at_mm":[0,2.54],"drill_mm":1.0,"diameter_mm":1.7},
+    {"num":"3","at_mm":[0,5.08],"drill_mm":1.0,"diameter_mm":1.7}
+  ]
+}
